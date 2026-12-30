@@ -1,0 +1,162 @@
+[
+    {
+        "video_id": "H0AXx4RuoLg",
+        "questions": [
+            {
+                "question": "What does the Spacing Guild control?",
+                "reference": "The Spacing Guild controls interstellar travel.",
+                "spans": [
+                    [
+                        71,
+                        83
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What is the Bene Gesserit's long-term objective concerning the Kwisatz Haderach?",
+                "reference": "The Bene Gesserit seek to bring about the Kwisatz Haderach, a male heir who would inherit generations of their knowledge and possess extraordinary abilities to shape events.",
+                "spans": [
+                    [
+                        83,
+                        107
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What are two important effects of the spice melange described in the recap?",
+                "reference": "Spice is highly addictive, offers health benefits and heightened awareness, and allows Guild Navigators to glimpse the future sufficiently to chart safe interstellar routes.",
+                "spans": [
+                    [
+                        107,
+                        124
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "Where can spice be mined, and what role do the sandworms play in its production?",
+                "reference": "Spice can be mined only on Arrakis. The Fremen call the giant sandworms Shai-Hulud, and the worms help facilitate the creation of spice.",
+                "spans": [
+                    [
+                        124,
+                        164
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "Which house was assigned to take over spice production on Arrakis from the Harkonnens?",
+                "reference": "House Atreides, led by Duke Leto, was assigned to take over spice production on Arrakis from House Harkonnen.",
+                "spans": [
+                    [
+                        165,
+                        190
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What ability did Lady Jessica teach Paul through her Bene Gesserit training?",
+                "reference": "Jessica trained Paul in the Bene Gesserit ways, including the Voice, which can compel another person to obey a command.",
+                "spans": [
+                    [
+                        216,
+                        227
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "Why was Reverend Mother Mohiam displeased with Jessica's decision to have Paul?",
+                "reference": "Jessica had been expected to bear a daughter, who would later become the mother of the Kwisatz Haderach. Instead, she chose to have a son, Paul, out of love for Duke Leto.",
+                "spans": [
+                    [
+                        244,
+                        266
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What was the purpose of the Gom Jabbar test, and how did Paul do?",
+                "reference": "The Gom Jabbar tested Paul's self-control in the face of agony. Paul passed, surprising Reverend Mother Mohiam.",
+                "spans": [
+                    [
+                        266,
+                        278
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What did the Emperor, the Harkonnens, and the Bene Gesserit have in common regarding House Atreides?",
+                "reference": "They were working together to destroy House Atreides, which was becoming increasingly popular among the other Great Houses.",
+                "spans": [
+                    [
+                        332,
+                        354
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "How did Duke Leto attempt to kill Baron Harkonnen when he was captured?",
+                "reference": "Dr. Yueh fitted Leto with a poison capsule. Leto released the poison near the Baron, killing others in the room, but the Baron's shield and floating implants saved him.",
+                "spans": [
+                    [
+                        398,
+                        428
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What happened after Jessica drank the Water of Life?",
+                "reference": "Jessica survived by using her Bene Gesserit training to transmute the poison. The ritual also affected her unborn daughter Alia, giving Alia consciousness and ancestral memories while still in the womb.",
+                "spans": [
+                    [
+                        551,
+                        574
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "Why did Paul take the name Muad'Dib?",
+                "reference": "Paul took the name Muad'Dib as a reference to the adaptable desert mouse he had seen. The name was also associated with the Fremen's term for the one that points the way.",
+                "spans": [
+                    [
+                        596,
+                        612
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "What family secret did Paul discover after taking the Water of Life?",
+                "reference": "Paul discovered through his ancestral memories that his mother, Jessica, was secretly the daughter of Baron Harkonnen.",
+                "spans": [
+                    [
+                        713,
+                        739
+                    ]
+                ],
+                "answerable": true
+            },
+            {
+                "question": "Which individuals are members of the secretive cabal opposing Paul nearly 20 years later?",
+                "answerable": false
+            },
+            {
+                "question": "By what exact process was Duncan Idaho brought back to life?",
+                "answerable": false
+            },
+            {
+                "question": "What is the complete outcome of the conspiracy against Paul in Dune: Part Three?",
+                "answerable": false
+            }
+        ]
+    }
+]
